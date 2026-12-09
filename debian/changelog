@@ -1,3 +1,11 @@
+yunohost-portal (13.0.3) stable; urgency=low
+
+  - Fix portal redirection when login timed out (9bf623ab)
+
+  Thanks to all contributors <3 ! (quartztester)
+
+ -- Félix Piédallu <felix@piedallu.me>  Wed, 9 Dec 2026 13:37:00 +0100
+
 yunohost-portal (13.0.2) stable; urgency=low
 
   - workflows: build: Fix stable / unstable test (2c8f310)
